@@ -1,0 +1,6 @@
+# layer-ical-table (clover-owl-trail) local ignores
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
+*.swp
