@@ -1,0 +1,1 @@
+Fetches an iCal feed over HTTP, filters container layer build windows using strict UTC timestamps, and formats the result as a Markdown table.
